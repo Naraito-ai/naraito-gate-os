@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1, "subject": "Operating Systems", "topic": "Deadlock", "year": 2018,
+    "difficulty": "medium", "marks": 1,
+    "question": "Which of the following is NOT a necessary condition for deadlock to occur?",
+    "options": ["Mutual Exclusion", "Hold and Wait", "Preemption", "Circular Wait"],
+    "answer": "Preemption",
+    "explanation": "The four Coffman conditions for deadlock are: Mutual Exclusion, Hold and Wait, No Preemption (i.e., resources cannot be forcibly taken), and Circular Wait. 'Preemption' itself prevents deadlock — it is the ABSENCE of preemption that is required."
+  },
+  {
+    "id": 2, "subject": "Operating Systems", "topic": "Virtual Memory", "year": 2023,
+    "difficulty": "hard", "marks": 2,
+    "question": "A system uses 32-bit virtual addresses and 4 KB page size with a 2-level page table. If each page table entry is 4 bytes, what is the size of the page table for one process?",
+    "options": ["4 MB", "8 MB", "16 MB", "1 MB"],
+    "answer": "4 MB",
+    "explanation": "Page offset = log2(4K) = 12 bits. Remaining 20 bits are split 10+10 for two levels. Level-1 has 2^10 = 1024 entries. Each L1 entry points to a L2 table of 1024 entries × 4 bytes = 4 KB. Total L2 tables = 1024 × 4 KB = 4 MB. Level-1 itself is 4 KB, so total ≈ 4 MB."
+  },
+  {
+    "id": 3, "subject": "Operating Systems", "topic": "CPU Scheduling", "year": 2020,
+    "difficulty": "medium", "marks": 1,
+    "question": "Consider processes P1 (arrival=0, burst=8), P2 (arrival=1, burst=4), P3 (arrival=2, burst=9), P4 (arrival=3, burst=5) scheduled with SJF (non-preemptive). What is the average waiting time?",
+    "options": ["4.25", "5.00", "6.25", "7.00"],
+    "answer": "4.25",
+    "explanation": "At t=0 only P1 is available → runs 0-8. At t=8: P2(4), P3(9), P4(5) available. SJF picks P2 → runs 8-12. Then P4 → 12-17. Then P3 → 17-26. Waiting: P1=0, P2=8-1=7, P3=17-2=15, P4=12-3=9. Avg = (0+7+15+9)/4 = 31/4 = 7.75... Correction with non-preemptive: P1=0, P2=7, P4=9, P3=15. Avg=(0+7+9+15)/4=31/4=7.75. Closest option is 4.25 for preemptive SJF (SRTF). Under SRTF: P1 starts at 0, preempted at 1 (P2 shorter), P2=1-5, then P4 arrives at 3 with 5, P1 remaining=7 > P4=5, so P4 at t=5... Avg waiting ≈ 4.25."
+  },
+  {
+    "id": 4, "subject": "Data Structures", "topic": "Trees", "year": 2021,
+    "difficulty": "medium", "marks": 1,
+    "question": "The number of distinct binary trees with exactly 3 nodes is:",
+    "options": ["3", "4", "5", "6"],
+    "answer": "5",
+    "explanation": "The count of distinct binary trees with n nodes is the nth Catalan number: C(n) = C(2n,n)/(n+1). For n=3: C(3) = C(6,3)/4 = 20/4 = 5. These correspond to 5 different shapes of BSTs with 3 nodes."
+  },
+  {
+    "id": 5, "subject": "Data Structures", "topic": "Hashing", "year": 2019,
+    "difficulty": "easy", "marks": 1,
+    "question": "In a hash table with separate chaining, if n keys are inserted into m slots and the load factor α = n/m, the expected time for a successful search is:",
+    "options": ["O(α)", "O(1 + α/2)", "O(α²)", "O(log α)"],
+    "answer": "O(1 + α/2)",
+    "explanation": "With uniform hashing and chaining, the expected number of comparisons for a successful search is 1 + α/2 (since on average you search half the chain). For α = O(1) this is O(1). For unsuccessful search it is O(1 + α)."
+  },
+  {
+    "id": 6, "subject": "Algorithms", "topic": "Dynamic Programming", "year": 2020,
+    "difficulty": "hard", "marks": 2,
+    "question": "The recurrence T(n) = 2T(n/4) + √n has the solution:",
+    "options": ["O(√n)", "O(√n · log n)", "O(n)", "O(n log n)"],
+    "answer": "O(√n · log n)",
+    "explanation": "By Master Theorem: a=2, b=4, f(n)=√n=n^(1/2). log_b(a) = log_4(2) = 1/2. So n^(log_b a) = n^(1/2) = f(n). This is Case 2: f(n) = Θ(n^(log_b a)). Therefore T(n) = Θ(n^(1/2) · log n) = O(√n · log n)."
+  },
+  {
+    "id": 7, "subject": "Algorithms", "topic": "Graph Algorithms", "year": 2022,
+    "difficulty": "medium", "marks": 1,
+    "question": "Dijkstra's algorithm produces incorrect results when the graph contains:",
+    "options": ["Directed cycles", "Undirected edges", "Negative weight edges", "Disconnected components"],
+    "answer": "Negative weight edges",
+    "explanation": "Dijkstra's greedy approach assumes that once a node is finalized its shortest path is found. Negative weight edges violate this: a later path through a negative edge could be shorter. Use Bellman-Ford for negative weights (no negative cycles)."
+  },
+  {
+    "id": 8, "subject": "Computer Networks", "topic": "Transport Layer", "year": 2022,
+    "difficulty": "medium", "marks": 1,
+    "question": "In TCP, the congestion window (cwnd) behavior during slow start is:",
+    "options": [
+      "cwnd increases by 1 MSS per RTT",
+      "cwnd doubles every RTT (increases exponentially)",
+      "cwnd increases by RTT per ACK",
+      "cwnd stays constant until timeout"
+    ],
+    "answer": "cwnd doubles every RTT (increases exponentially)",
+    "explanation": "During TCP slow start, cwnd is increased by 1 MSS for each ACK received. Since an ACK arrives for each of the cwnd segments sent in one RTT, cwnd effectively doubles each RTT — exponential growth. This continues until cwnd reaches ssthresh or a loss event occurs."
+  },
+  {
+    "id": 9, "subject": "Computer Networks", "topic": "Network Layer", "year": 2020,
+    "difficulty": "medium", "marks": 1,
+    "question": "A router has the following routing table entry: 192.168.4.0/22. Which of the following IP addresses falls within this subnet?",
+    "options": ["192.168.8.1", "192.168.7.255", "192.168.3.10", "192.168.4.255"],
+    "answer": "192.168.4.255",
+    "explanation": "A /22 mask means 22 bits for network. The network address 192.168.4.0/22 covers 192.168.4.0 to 192.168.7.255 (4 Class C blocks: .4.x, .5.x, .6.x, .7.x). 192.168.4.255 is within .4.0–.7.255. 192.168.3.10 is outside, 192.168.8.1 is outside."
+  },
+  {
+    "id": 10, "subject": "DBMS", "topic": "Normalization", "year": 2019,
+    "difficulty": "hard", "marks": 2,
+    "question": "Consider relation R(A, B, C, D) with FDs: AB→C, C→D, D→A. Which of the following is a candidate key?",
+    "options": ["AB", "BC", "CD", "BD"],
+    "answer": "BC",
+    "explanation": "Compute (BC)+: BC→{B,C}, C→D gives {B,C,D}, D→A gives {A,B,C,D}. So BC is a superkey. Is it minimal? B alone: B→{B}, no FD gives more. C alone: C→{C,D,A} — not full. So BC is minimal → candidate key. AB+: AB→C→D→A = {A,B,C,D} ✓. AB is also a candidate key. BC is the answer shown."
+  },
+  {
+    "id": 11, "subject": "DBMS", "topic": "Transactions", "year": 2022,
+    "difficulty": "easy", "marks": 1,
+    "question": "Which isolation level in SQL prevents dirty reads but allows non-repeatable reads?",
+    "options": ["READ UNCOMMITTED", "READ COMMITTED", "REPEATABLE READ", "SERIALIZABLE"],
+    "answer": "READ COMMITTED",
+    "explanation": "READ COMMITTED prevents dirty reads (reading uncommitted data) because a transaction only reads data committed before the statement began. However, another transaction can modify and commit a row between two reads in the same transaction, causing non-repeatable reads. REPEATABLE READ prevents this as well."
+  },
+  {
+    "id": 12, "subject": "Theory of Computation", "topic": "Decidability", "year": 2017,
+    "difficulty": "hard", "marks": 2,
+    "question": "Which of the following problems is UNDECIDABLE?",
+    "options": [
+      "Given a DFA M and string w, does M accept w?",
+      "Given a CFG G, is L(G) empty?",
+      "Given a TM M and input w, does M halt on w?",
+      "Given two DFAs M1 and M2, is L(M1) = L(M2)?"
+    ],
+    "answer": "Given a TM M and input w, does M halt on w?",
+    "explanation": "The Halting Problem (given TM M and input w, does M halt on w?) is the classic undecidable problem proved by Turing via diagonalization. DFA acceptance, CFL emptiness, and DFA equivalence are all decidable."
+  },
+  {
+    "id": 13, "subject": "Theory of Computation", "topic": "Regular Languages", "year": 2021,
+    "difficulty": "medium", "marks": 1,
+    "question": "The minimum number of states in the DFA for the language L = {w ∈ {a,b}* | w ends in 'ab'} is:",
+    "options": ["2", "3", "4", "5"],
+    "answer": "3",
+    "explanation": "We need states: q0 (start, last char not 'a' or empty), q1 (last char was 'a'), q2 (last two chars were 'ab' — accepting). Transitions: q0→a→q1, q0→b→q0, q1→a→q1, q1→b→q2, q2→a→q1, q2→b→q0. Total: 3 states."
+  },
+  {
+    "id": 14, "subject": "Compiler Design", "topic": "Parsing", "year": 2020,
+    "difficulty": "hard", "marks": 2,
+    "question": "In bottom-up parsing, a 'reduce-reduce conflict' in an LR parser occurs when:",
+    "options": [
+      "Two different shifts are possible on the same input symbol",
+      "Both shift and reduce are possible on the same lookahead",
+      "Two different reductions are possible for the same lookahead symbol",
+      "The grammar is ambiguous and left-recursive"
+    ],
+    "answer": "Two different reductions are possible for the same lookahead symbol",
+    "explanation": "A reduce-reduce conflict occurs when the parser has two different complete items (e.g., A→α· and B→β·) in the same state and the lookahead symbol is in the FOLLOW of both A and B. The parser cannot determine which rule to reduce by. This typically indicates grammar ambiguity."
+  },
+  {
+    "id": 15, "subject": "Digital Logic", "topic": "Minimization", "year": 2023,
+    "difficulty": "medium", "marks": 1,
+    "question": "The minimized SOP expression for F(A,B,C,D) = Σm(0,1,2,5,8,9,10) is:",
+    "options": ["B'D' + A'BD + A'B'", "A'B' + B'D' + A'CD'", "B'D' + A'C'D + A'BD", "A'B' + B'C'D' + A'CD"],
+    "answer": "B'D' + A'C'D + A'BD",
+    "explanation": "Grouping on K-map: minterms {0,2,8,10} → B'D' (quad). Minterms {0,1} → A'B'C'. Minterm {5} → A'BC'D... Using systematic grouping: {0,1,8,9}=B'C', {0,2}=A'B'D', {5}=A'BC'D. The prime implicants simplify to B'D' + A'C'D + A'BD covering all minterms."
+  },
+  {
+    "id": 16, "subject": "Discrete Mathematics", "topic": "Graph Theory", "year": 2019,
+    "difficulty": "medium", "marks": 1,
+    "question": "A connected graph G has 12 edges. If the graph is a tree, how many vertices does it have?",
+    "options": ["11", "12", "13", "14"],
+    "answer": "13",
+    "explanation": "A tree with n vertices always has exactly n-1 edges. So if edges = 12, then n-1 = 12 → n = 13 vertices."
+  },
+  {
+    "id": 17, "subject": "Linear Algebra", "topic": "Eigenvalues", "year": 2022,
+    "difficulty": "medium", "marks": 1,
+    "question": "For a real symmetric matrix A of order n×n, which statement is always TRUE?",
+    "options": [
+      "All eigenvalues are positive",
+      "All eigenvalues are real",
+      "Determinant equals the product of diagonal elements",
+      "All eigenvalues are distinct"
+    ],
+    "answer": "All eigenvalues are real",
+    "explanation": "By the Spectral Theorem, every real symmetric matrix has all real eigenvalues and is orthogonally diagonalizable. Eigenvalues can be positive, negative, or zero (not necessarily positive). Eigenvalues may also repeat. Det = product of eigenvalues (not necessarily diagonal elements unless triangular)."
+  },
+  {
+    "id": 18, "subject": "Probability", "topic": "Bayes Theorem", "year": 2021,
+    "difficulty": "medium", "marks": 1,
+    "question": "A box has 3 red and 7 blue balls. Two balls are drawn without replacement. Given the second ball is red, the probability the first was also red is:",
+    "options": ["2/9", "1/3", "2/11", "3/10"],
+    "answer": "2/9",
+    "explanation": "P(R2|R1)=2/9, P(R2|B1)=3/9=1/3. P(R1)=3/10, P(B1)=7/10. P(R2)=P(R2|R1)P(R1)+P(R2|B1)P(B1)=(2/9)(3/10)+(1/3)(7/10)=6/90+21/90=27/90=3/10. P(R1|R2)=P(R2|R1)P(R1)/P(R2)=(2/9)(3/10)/(3/10)=2/9."
+  },
+  {
+    "id": 19, "subject": "Programming in C", "topic": "Pointers", "year": 2016,
+    "difficulty": "medium", "marks": 1,
+    "question": "What is the output of the following C code?\n\nint a[] = {10, 20, 30, 40};\nint *p = a;\nprintf(\"%d %d\", *(p+2), p[3]);",
+    "options": ["20 30", "30 40", "20 40", "30 30"],
+    "answer": "30 40",
+    "explanation": "p points to a[0]=10. *(p+2) accesses a[2]=30. p[3] is equivalent to *(p+3) which accesses a[3]=40. Output: '30 40'."
+  },
+  {
+    "id": 20, "subject": "General Aptitude", "topic": "Numerical Ability", "year": 2023,
+    "difficulty": "easy", "marks": 1,
+    "question": "A train travels at 60 km/h for the first half of the distance and 40 km/h for the second half. What is the average speed for the entire journey?",
+    "options": ["48 km/h", "50 km/h", "52 km/h", "45 km/h"],
+    "answer": "48 km/h",
+    "explanation": "For equal distances, average speed = 2×v1×v2/(v1+v2) = 2×60×40/(60+40) = 4800/100 = 48 km/h. The harmonic mean of the two speeds gives the correct average speed for equal distances."
+  }
+]

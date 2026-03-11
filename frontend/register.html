@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register — Naraito GATE OS</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>"/>
+</head>
+<body>
+  <div class="auth-bg">
+    <div class="auth-grid-bg"></div>
+    <div class="auth-stars" id="authStars"></div>
+
+    <div class="auth-panel">
+      <div class="auth-card">
+        <div class="auth-logo">
+          <div class="auth-logo-icon">🎯</div>
+          <div class="auth-logo-text">NARAITO GATE OS</div>
+          <div class="auth-logo-sub">Smart Preparation System for GATE CSE</div>
+        </div>
+
+        <div class="auth-title">Create Account</div>
+        <div class="auth-subtitle">Start your GATE preparation journey today</div>
+
+        <div class="auth-error" id="registerError"></div>
+
+        <div class="form-group">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-input" id="regName" placeholder="Enter your full name" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Username</label>
+          <input type="text" class="form-input" id="regUsername" placeholder="Choose a username" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-input" id="regEmail" placeholder="Enter your email" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">GATE Year Target</label>
+          <select class="form-select full-width" id="regYear" style="width:100%;padding:14px 16px;">
+            <option value="2025">GATE 2025</option>
+            <option value="2026" selected>GATE 2026</option>
+            <option value="2027">GATE 2027</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-input" id="regPassword" placeholder="Create a password (min 6 chars)" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Confirm Password</label>
+          <input type="password" class="form-input" id="regConfirm" placeholder="Confirm your password" />
+        </div>
+
+        <button class="btn btn-primary" onclick="handleRegister()">
+          <span>🚀</span> CREATE ACCOUNT
+        </button>
+
+        <div class="auth-footer">
+          Already have an account? <a href="login.html">Sign In</a>
+        </div>
+      </div>
+
+      <div style="text-align:center; margin-top:16px; font-size:12px; color:var(--text-muted);">
+        Built by <span style="color:var(--accent-cyan); font-weight:600;">Naraito</span> · GATE CSE 2025–26
+      </div>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+  <script>
+    const starsContainer = document.getElementById('authStars');
+    for (let i = 0; i < 80; i++) {
+      const star = document.createElement('div');
+      star.className = 'star';
+      star.style.cssText = `left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*4}s;animation-duration:${2+Math.random()*3}s;`;
+      starsContainer.appendChild(star);
+    }
+
+    if (localStorage.getItem('gate_user')) window.location.href = 'desktop.html';
+  </script>
+</body>
+</html>

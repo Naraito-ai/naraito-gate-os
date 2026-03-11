@@ -1,0 +1,16 @@
+[
+  { "id": "c-programming", "name": "Programming in C", "icon": "💻", "color": "#00d4ff", "topics": ["Pointers", "Arrays", "Strings", "Structures", "File I/O", "Dynamic Memory", "Recursion", "Functions"] },
+  { "id": "data-structures", "name": "Data Structures", "icon": "🌳", "color": "#00ff88", "topics": ["Arrays", "Linked Lists", "Stacks", "Queues", "Trees", "Binary Search Trees", "Heaps", "Graphs", "Hashing"] },
+  { "id": "algorithms", "name": "Algorithms", "icon": "⚡", "color": "#ffaa00", "topics": ["Sorting", "Searching", "Greedy", "Dynamic Programming", "Divide and Conquer", "Backtracking", "Graph Algorithms", "Complexity Analysis"] },
+  { "id": "operating-systems", "name": "Operating Systems", "icon": "🖥️", "color": "#ff6b6b", "topics": ["Process Management", "Scheduling", "Memory Management", "Virtual Memory", "File Systems", "Deadlocks", "Synchronization", "I/O Management"] },
+  { "id": "computer-networks", "name": "Computer Networks", "icon": "🌐", "color": "#a78bfa", "topics": ["OSI Model", "TCP/IP", "Routing", "Switching", "DNS", "HTTP", "Network Security", "Congestion Control"] },
+  { "id": "dbms", "name": "DBMS", "icon": "🗄️", "color": "#34d399", "topics": ["ER Model", "Relational Algebra", "SQL", "Normalization", "Transactions", "Concurrency", "Indexing", "Query Optimization"] },
+  { "id": "theory-of-computation", "name": "Theory of Computation", "icon": "🔣", "color": "#f59e0b", "topics": ["Finite Automata", "Regular Languages", "CFG", "PDA", "Turing Machine", "Decidability", "Complexity Classes"] },
+  { "id": "compiler-design", "name": "Compiler Design", "icon": "🔧", "color": "#ec4899", "topics": ["Lexical Analysis", "Parsing", "Syntax Analysis", "Semantic Analysis", "Code Generation", "Optimization", "Symbol Table"] },
+  { "id": "digital-logic", "name": "Digital Logic", "icon": "🔌", "color": "#06b6d4", "topics": ["Boolean Algebra", "Logic Gates", "Combinational Circuits", "Sequential Circuits", "Flip-Flops", "Counters", "Number Systems"] },
+  { "id": "discrete-mathematics", "name": "Discrete Mathematics", "icon": "📐", "color": "#8b5cf6", "topics": ["Set Theory", "Relations", "Functions", "Graph Theory", "Combinatorics", "Logic", "Recurrence Relations"] },
+  { "id": "linear-algebra", "name": "Linear Algebra", "icon": "📊", "color": "#10b981", "topics": ["Matrices", "Determinants", "Eigenvalues", "Vector Spaces", "Linear Transformations", "Systems of Equations"] },
+  { "id": "probability", "name": "Probability", "icon": "🎲", "color": "#f97316", "topics": ["Probability Theory", "Random Variables", "Distributions", "Bayes Theorem", "Expectation", "Conditional Probability"] },
+  { "id": "calculus", "name": "Calculus", "icon": "∫", "color": "#84cc16", "topics": ["Limits", "Derivatives", "Integration", "Partial Derivatives", "Maxima/Minima", "Series"] },
+  { "id": "general-aptitude", "name": "General Aptitude", "icon": "🧠", "color": "#e11d48", "topics": ["Verbal Ability", "Numerical Ability", "Reasoning", "Data Interpretation", "Word Problems"] }
+]

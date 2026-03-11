@@ -1,0 +1,1482 @@
+[
+  {
+    "id": 1,
+    "subject": "Operating Systems",
+    "category": "YouTube Lectures",
+    "title": "OS Full Course \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLG9aCp4uE-s17rFjWM8KchGlffXgOzzVP",
+    "type": "video"
+  },
+  {
+    "id": 2,
+    "subject": "Operating Systems",
+    "category": "Revision Videos",
+    "title": "OS Revision & PYQ Video Solutions",
+    "url": "https://youtube.com/playlist?list=PLIPZ2_p3RNHixlIaarIXGPy-eggJQMxd_",
+    "type": "video"
+  },
+  {
+    "id": 3,
+    "subject": "Operating Systems",
+    "category": "NPTEL Lectures",
+    "title": "OS NPTEL Lectures",
+    "url": "https://youtube.com/playlist?list=PLyqSpQzTE6M9SYI5RqwFYtFYab94gJpWk",
+    "type": "video"
+  },
+  {
+    "id": 4,
+    "subject": "Operating Systems",
+    "category": "Textbooks",
+    "title": "Operating Systems \u2014 Silberschatz, Galvin (9E) | Ch 2-12",
+    "url": "#",
+    "type": "book"
+  },
+  {
+    "id": 5,
+    "subject": "Operating Systems",
+    "category": "Topicwise PYQs",
+    "title": "OS Topicwise PYQs \u2014 GATE 2025 (GateOverflow PDFs)",
+    "url": "https://github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2025",
+    "type": "pyq"
+  },
+  {
+    "id": 6,
+    "subject": "Operating Systems",
+    "category": "Practice Tests",
+    "title": "GO OS Test 1",
+    "url": "https://gateoverflow.in/exam/32/go2017-os-1",
+    "type": "test"
+  },
+  {
+    "id": 7,
+    "subject": "Operating Systems",
+    "category": "Practice Tests",
+    "title": "GO OS Test 2",
+    "url": "https://gateoverflow.in/exam/32/go2017-os-2",
+    "type": "test"
+  },
+  {
+    "id": 8,
+    "subject": "Operating Systems",
+    "category": "Practice Tests",
+    "title": "GO OS Test 3",
+    "url": "https://gateoverflow.in/exam/32/go2017-os-3",
+    "type": "test"
+  },
+  {
+    "id": 9,
+    "subject": "Operating Systems",
+    "category": "Practice Tests",
+    "title": "OS GATE 2020 Previous GATE Test",
+    "url": "https://gateoverflow.in/exam/148/operating-systems-gate2020-previous-gate-2",
+    "type": "test"
+  },
+  {
+    "id": 10,
+    "subject": "Computer Organization",
+    "category": "YouTube Lectures",
+    "title": "COA Full Course \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLG9aCp4uE-s0xddCBjwMDnEVyc523WbA2",
+    "type": "video"
+  },
+  {
+    "id": 11,
+    "subject": "Computer Organization",
+    "category": "Revision Videos",
+    "title": "COA Revision & PYQ Video Solutions",
+    "url": "https://youtube.com/playlist?list=PLG9aCp4uE-s2qCKKu2XD3zDK-NFEvE91n",
+    "type": "video"
+  },
+  {
+    "id": 12,
+    "subject": "Computer Organization",
+    "category": "NPTEL Lectures",
+    "title": "COA NPTEL Lectures (IIT)",
+    "url": "https://youtube.com/playlist?list=PLgHucKw979AvcnTpPNZMZyORdL5HvTr9m",
+    "type": "video"
+  },
+  {
+    "id": 13,
+    "subject": "Computer Organization",
+    "category": "NPTEL Lectures",
+    "title": "COA NPTEL Lectures \u2014 Alternate",
+    "url": "https://youtube.com/playlist?list=PL2F82ECDF8BB71B0C",
+    "type": "video"
+  },
+  {
+    "id": 14,
+    "subject": "Computer Organization",
+    "category": "Textbooks",
+    "title": "Computer Organisation \u2014 Carl Hamacher | Ch 1.6, 2.1-2.10, 4-5",
+    "url": "#",
+    "type": "book"
+  },
+  {
+    "id": 15,
+    "subject": "Computer Organization",
+    "category": "Textbooks",
+    "title": "Computer Organization & Design \u2014 Patterson & Hennessy | Ch 1-2, 4-5",
+    "url": "#",
+    "type": "book"
+  },
+  {
+    "id": 16,
+    "subject": "Computer Organization",
+    "category": "Topicwise PYQs",
+    "title": "COA Topicwise PYQs \u2014 GATE 2025",
+    "url": "https://github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2025",
+    "type": "pyq"
+  },
+  {
+    "id": 17,
+    "subject": "Computer Organization",
+    "category": "Practice Tests",
+    "title": "Computer Architecture Test 1",
+    "url": "https://gateoverflow.in/exam/46/computer-architecture",
+    "type": "test"
+  },
+  {
+    "id": 18,
+    "subject": "Computer Organization",
+    "category": "Practice Tests",
+    "title": "Computer Architecture Test 2",
+    "url": "https://gateoverflow.in/exam/83/computer-architecture-2",
+    "type": "test"
+  },
+  {
+    "id": 19,
+    "subject": "Computer Organization",
+    "category": "Practice Tests",
+    "title": "COA GATE 2020 Previous Test 1",
+    "url": "https://gateoverflow.in/exam/153/co-and-architecture-gate2020-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 20,
+    "subject": "Computer Organization",
+    "category": "Practice Tests",
+    "title": "COA GATE 2020 Previous Test 2",
+    "url": "https://gateoverflow.in/exam/154/co-and-architecture-gate2020-previous-gate-2",
+    "type": "test"
+  },
+  {
+    "id": 21,
+    "subject": "Computer Organization",
+    "category": "Practice Tests",
+    "title": "COA GATE 2020 Previous Test 3",
+    "url": "https://gateoverflow.in/exam/168/co-and-architecture-gate2020-previous-gate-3",
+    "type": "test"
+  },
+  {
+    "id": 22,
+    "subject": "Computer Organization",
+    "category": "Practice Tests",
+    "title": "COA GATE 2020 Previous Test 4",
+    "url": "https://gateoverflow.in/exam/169/co-and-architecture-gate2020-previous-gate-4",
+    "type": "test"
+  },
+  {
+    "id": 23,
+    "subject": "Computer Networks",
+    "category": "YouTube Lectures",
+    "title": "CN Full Course \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLC36xJgs4dxHT-TxTy3U1slr5RaBJGaLd",
+    "type": "video"
+  },
+  {
+    "id": 24,
+    "subject": "Computer Networks",
+    "category": "Revision Videos",
+    "title": "CN Revision & PYQ Video Solutions",
+    "url": "https://youtube.com/playlist?list=PLIPZ2_p3RNHim3NUSNOb7ffyhaE5MSkmE",
+    "type": "video"
+  },
+  {
+    "id": 25,
+    "subject": "Computer Networks",
+    "category": "NPTEL Lectures",
+    "title": "CN NPTEL Lectures",
+    "url": "https://youtube.com/playlist?list=PLbRMhDVUMngf-peFloB7kyiA40EptH1up",
+    "type": "video"
+  },
+  {
+    "id": 26,
+    "subject": "Computer Networks",
+    "category": "YouTube Lectures",
+    "title": "CN Videos by Prof. Jim Kurose (Textbook Author)",
+    "url": "https://www.youtube.com/@JimKurose/videos",
+    "type": "video"
+  },
+  {
+    "id": 27,
+    "subject": "Computer Networks",
+    "category": "Textbooks",
+    "title": "Data Communications & Networking \u2014 Forouzan (5E) | Ch 1-3, 8-24",
+    "url": "#",
+    "type": "book"
+  },
+  {
+    "id": 28,
+    "subject": "Computer Networks",
+    "category": "Topicwise PYQs",
+    "title": "CN Topicwise PYQs \u2014 GATE 2025",
+    "url": "https://github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2025",
+    "type": "pyq"
+  },
+  {
+    "id": 29,
+    "subject": "Computer Networks",
+    "category": "Practice Tests",
+    "title": "Computer Networks Test 1",
+    "url": "https://gateoverflow.in/exam/49/computer-networks",
+    "type": "test"
+  },
+  {
+    "id": 30,
+    "subject": "Computer Networks",
+    "category": "Practice Tests",
+    "title": "CN GATE 2020 Previous Test 1",
+    "url": "https://gateoverflow.in/exam/143/computer-networks-gate2020-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 31,
+    "subject": "Computer Networks",
+    "category": "Practice Tests",
+    "title": "CN GATE 2020 Previous Test 2",
+    "url": "https://gateoverflow.in/exam/144/computer-networks-gate2020-previous-gate-2",
+    "type": "test"
+  },
+  {
+    "id": 32,
+    "subject": "Compiler Design",
+    "category": "YouTube Lectures",
+    "title": "Compiler Design Full Course \u2014 Sanchit Jain",
+    "url": "https://youtube.com/playlist?list=PLEbnTDJUr_IcPtUXFy2b1sGRPsLFMghhS",
+    "type": "video"
+  },
+  {
+    "id": 33,
+    "subject": "Compiler Design",
+    "category": "YouTube Lectures",
+    "title": "Compiler Design \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLIPZ2_p3RNHj8kDhh1OCIzEha8qhzfe1f",
+    "type": "video"
+  },
+  {
+    "id": 34,
+    "subject": "Compiler Design",
+    "category": "Revision Videos",
+    "title": "CD Revision & PYQ Video Solutions",
+    "url": "https://youtube.com/playlist?list=PLIPZ2_p3RNHjy3eH_qRImIs5dVUTpr9ga",
+    "type": "video"
+  },
+  {
+    "id": 35,
+    "subject": "Compiler Design",
+    "category": "NPTEL Lectures",
+    "title": "Compiler Design NPTEL",
+    "url": "https://youtube.com/playlist?list=PL54i8TI-dREaHgsBFNalWnz-bC9CZkOBb",
+    "type": "video"
+  },
+  {
+    "id": 36,
+    "subject": "Compiler Design",
+    "category": "NPTEL Lectures",
+    "title": "Compilers Course \u2014 Prof. Alex Aiken (Stanford / edX)",
+    "url": "https://www.edx.org/learn/computer-science/stanford-university-compilers",
+    "type": "video"
+  },
+  {
+    "id": 37,
+    "subject": "Compiler Design",
+    "category": "Textbooks",
+    "title": "Compilers: Principles, Techniques & Tools \u2014 Aho, Sethi, Ullman (Dragon Book)",
+    "url": "#",
+    "type": "book"
+  },
+  {
+    "id": 38,
+    "subject": "Compiler Design",
+    "category": "Topicwise PYQs",
+    "title": "CD Topicwise PYQs \u2014 GATE 2025",
+    "url": "https://github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2025",
+    "type": "pyq"
+  },
+  {
+    "id": 39,
+    "subject": "Compiler Design",
+    "category": "Practice Tests",
+    "title": "GO 2019 Compiler Test 1 \u2014 Parsing",
+    "url": "https://gateoverflow.in/exam/139/go2019-compiler1-parsing",
+    "type": "test"
+  },
+  {
+    "id": 40,
+    "subject": "Compiler Design",
+    "category": "Practice Tests",
+    "title": "Compiler Design Test",
+    "url": "https://gateoverflow.in/exam/47/compiler-design",
+    "type": "test"
+  },
+  {
+    "id": 41,
+    "subject": "Compiler Design",
+    "category": "Practice Tests",
+    "title": "Compilers GATE 2020 Previous Test 1",
+    "url": "https://gateoverflow.in/exam/151/compilers-gate2020-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 42,
+    "subject": "Compiler Design",
+    "category": "Practice Tests",
+    "title": "Compilers GATE 2020 Previous Test 2",
+    "url": "https://gateoverflow.in/exam/152/compilers-gate2020-previous-gate-2",
+    "type": "test"
+  },
+  {
+    "id": 43,
+    "subject": "Compiler Design",
+    "category": "Practice Tests",
+    "title": "Compilers GATE 2020 Previous Test 3",
+    "url": "https://gateoverflow.in/exam/167/compilers-gate2020-previous-gate-3",
+    "type": "test"
+  },
+  {
+    "id": 44,
+    "subject": "Theory of Computation",
+    "category": "YouTube Lectures",
+    "title": "TOC Full Course \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLC36xJgs4dxGvebewU4z2CZYo-8nB93E7",
+    "type": "video"
+  },
+  {
+    "id": 45,
+    "subject": "Theory of Computation",
+    "category": "Revision Videos",
+    "title": "TOC Revision & PYQ Video Solutions",
+    "url": "https://youtube.com/playlist?list=PLIPZ2_p3RNHhXeEdbXsi34ePvUjL8I-Q9",
+    "type": "video"
+  },
+  {
+    "id": 46,
+    "subject": "Theory of Computation",
+    "category": "NPTEL Lectures",
+    "title": "TOC NPTEL Lectures",
+    "url": "https://youtube.com/playlist?list=PLbRMhDVUMngcwWkzVTm_kFH6JW4JCtAUM",
+    "type": "video"
+  },
+  {
+    "id": 47,
+    "subject": "Theory of Computation",
+    "category": "Textbooks",
+    "title": "Formal Languages & Automata \u2014 Peter Linz (6E) | Ch 1-12, Appendix-A",
+    "url": "#",
+    "type": "book"
+  },
+  {
+    "id": 48,
+    "subject": "Theory of Computation",
+    "category": "Topicwise PYQs",
+    "title": "TOC Topicwise PYQs \u2014 GATE 2025",
+    "url": "https://github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2025",
+    "type": "pyq"
+  },
+  {
+    "id": 49,
+    "subject": "Theory of Computation",
+    "category": "Practice Tests",
+    "title": "TOC Test 1",
+    "url": "https://gateoverflow.in/exam/48/theory-of-computation",
+    "type": "test"
+  },
+  {
+    "id": 50,
+    "subject": "Theory of Computation",
+    "category": "Practice Tests",
+    "title": "TOC Test 2",
+    "url": "https://gateoverflow.in/exam/84/theory-of-computation-test-2",
+    "type": "test"
+  },
+  {
+    "id": 51,
+    "subject": "Theory of Computation",
+    "category": "Practice Tests",
+    "title": "TOC Previous GATE Test 1",
+    "url": "https://gateoverflow.in/exam/86/theory-of-computation-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 52,
+    "subject": "Theory of Computation",
+    "category": "Practice Tests",
+    "title": "TOC GATE 2020 Previous Test 1",
+    "url": "https://gateoverflow.in/exam/149/theory-of-computation-gate2020-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 53,
+    "subject": "Theory of Computation",
+    "category": "Practice Tests",
+    "title": "TOC GATE 2020 Previous Test 2",
+    "url": "https://gateoverflow.in/exam/150/theory-of-computation-gate2020-previous-gate-2",
+    "type": "test"
+  },
+  {
+    "id": 54,
+    "subject": "Theory of Computation",
+    "category": "Practice Tests",
+    "title": "TOC GATE 2020 Previous Test 3",
+    "url": "https://gateoverflow.in/exam/170/theory-of-computation-gate2020-previous-gate-3",
+    "type": "test"
+  },
+  {
+    "id": 55,
+    "subject": "Theory of Computation",
+    "category": "Practice Tests",
+    "title": "TOC GATE 2020 Previous Test 4",
+    "url": "https://gateoverflow.in/exam/171/theory-of-computation-gate2020-previous-gate-4",
+    "type": "test"
+  },
+  {
+    "id": 56,
+    "subject": "Programming in C",
+    "category": "YouTube Lectures",
+    "title": "C Programming Full Course \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLbE3-5DBkMUkATaUFgDIpBDbfnym0qvsQ",
+    "type": "video"
+  },
+  {
+    "id": 57,
+    "subject": "Programming in C",
+    "category": "NPTEL Lectures",
+    "title": "C Programming NPTEL Lectures",
+    "url": "https://youtube.com/playlist?list=PLEAYkSg4uSQ2k6GwNhpgSHodGT8wfvgwu",
+    "type": "video"
+  },
+  {
+    "id": 58,
+    "subject": "Programming in C",
+    "category": "Textbooks",
+    "title": "The C Programming Language \u2014 Kernighan & Ritchie (2E) | Ch 1-8",
+    "url": "#",
+    "type": "book"
+  },
+  {
+    "id": 59,
+    "subject": "Programming in C",
+    "category": "Topicwise PYQs",
+    "title": "C Programming Topicwise PYQs \u2014 GATE 2025",
+    "url": "https://github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2025",
+    "type": "pyq"
+  },
+  {
+    "id": 60,
+    "subject": "Programming in C",
+    "category": "Practice Tests",
+    "title": "GO Programming Test 1",
+    "url": "https://gateoverflow.in/exam/39/go2017-programming-1",
+    "type": "test"
+  },
+  {
+    "id": 61,
+    "subject": "Programming in C",
+    "category": "Practice Tests",
+    "title": "GO Programming Test 2",
+    "url": "https://gateoverflow.in/exam/80/go_programming-test-2",
+    "type": "test"
+  },
+  {
+    "id": 62,
+    "subject": "Programming in C",
+    "category": "Practice Tests",
+    "title": "Programming GATE 2020 Previous Test 1",
+    "url": "https://gateoverflow.in/exam/181/programming-gate2020-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 63,
+    "subject": "Programming in C",
+    "category": "Practice Tests",
+    "title": "Programming GATE 2020 Previous Test 2",
+    "url": "https://gateoverflow.in/exam/182/programming-gate2020-previous-gate-2",
+    "type": "test"
+  },
+  {
+    "id": 64,
+    "subject": "Data Structures",
+    "category": "YouTube Lectures",
+    "title": "Data Structures Full Course \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLIC0AxWOdm5BvHpI_AtPqqjoADnSqcYgp",
+    "type": "video"
+  },
+  {
+    "id": 65,
+    "subject": "Data Structures",
+    "category": "Revision Videos",
+    "title": "DS Revision & PYQ Video Solutions",
+    "url": "https://youtube.com/playlist?list=PLG9aCp4uE-s3Rs4AjzG0VcXQCggmOJJ6W",
+    "type": "video"
+  },
+  {
+    "id": 66,
+    "subject": "Data Structures",
+    "category": "NPTEL Lectures",
+    "title": "Data Structures NPTEL Lectures",
+    "url": "https://youtube.com/playlist?list=PLBF3763AF2E1C572F",
+    "type": "video"
+  },
+  {
+    "id": 67,
+    "subject": "Data Structures",
+    "category": "Textbooks",
+    "title": "Data Structures & Algorithms \u2014 Narasimha Karumanchi",
+    "url": "#",
+    "type": "book"
+  },
+  {
+    "id": 68,
+    "subject": "Data Structures",
+    "category": "Topicwise PYQs",
+    "title": "DS Topicwise PYQs \u2014 GATE 2025",
+    "url": "https://github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2025",
+    "type": "pyq"
+  },
+  {
+    "id": 69,
+    "subject": "Data Structures",
+    "category": "Practice Tests",
+    "title": "Data Structures Test",
+    "url": "https://gateoverflow.in/exam/52/data-structure-set-2",
+    "type": "test"
+  },
+  {
+    "id": 70,
+    "subject": "Data Structures",
+    "category": "Practice Tests",
+    "title": "DS GATE 2020 Previous Test 1",
+    "url": "https://gateoverflow.in/exam/177/data-structures-gate2020-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 71,
+    "subject": "Data Structures",
+    "category": "Practice Tests",
+    "title": "DS GATE 2020 Previous Test 2",
+    "url": "https://gateoverflow.in/exam/178/data-structures-gate2020-previous-gate-2",
+    "type": "test"
+  },
+  {
+    "id": 72,
+    "subject": "Data Structures",
+    "category": "Practice Tests",
+    "title": "DS GATE 2020 Previous Test 3",
+    "url": "https://gateoverflow.in/exam/179/data-structures-gate2020-previous-gate-3",
+    "type": "test"
+  },
+  {
+    "id": 73,
+    "subject": "Data Structures",
+    "category": "Practice Tests",
+    "title": "DS GATE 2020 Previous Test 4",
+    "url": "https://gateoverflow.in/exam/180/data-structures-gate2020-previous-gate-4",
+    "type": "test"
+  },
+  {
+    "id": 74,
+    "subject": "Algorithms",
+    "category": "YouTube Lectures",
+    "title": "Algorithms Full Course \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLAXnLdrLnQpRcveZTtD644gM9uzYqJCwr",
+    "type": "video"
+  },
+  {
+    "id": 75,
+    "subject": "Algorithms",
+    "category": "Revision Videos",
+    "title": "Algorithms Revision & PYQ Video Solutions",
+    "url": "https://youtube.com/playlist?list=PLIPZ2_p3RNHjUCHdJp-_soSSmhgmO4i0T",
+    "type": "video"
+  },
+  {
+    "id": 76,
+    "subject": "Algorithms",
+    "category": "NPTEL Lectures",
+    "title": "Algorithms NPTEL Lectures",
+    "url": "https://youtube.com/playlist?list=PL7DC83C6B3312DF1E",
+    "type": "video"
+  },
+  {
+    "id": 77,
+    "subject": "Algorithms",
+    "category": "Textbooks",
+    "title": "Introduction to Algorithms \u2014 CLRS (3E) | Ch 1-4, 6-17, 21-25",
+    "url": "#",
+    "type": "book"
+  },
+  {
+    "id": 78,
+    "subject": "Algorithms",
+    "category": "Textbooks",
+    "title": "Algorithm Design \u2014 Kleinberg & Tardos | Ch 1-6",
+    "url": "#",
+    "type": "book"
+  },
+  {
+    "id": 79,
+    "subject": "Algorithms",
+    "category": "Topicwise PYQs",
+    "title": "Algorithms Topicwise PYQs \u2014 GATE 2025",
+    "url": "https://github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2025",
+    "type": "pyq"
+  },
+  {
+    "id": 80,
+    "subject": "Algorithms",
+    "category": "Practice Tests",
+    "title": "GO Algorithms Test 1",
+    "url": "https://gateoverflow.in/exam/37/go2017-algorithms-1",
+    "type": "test"
+  },
+  {
+    "id": 81,
+    "subject": "Algorithms",
+    "category": "Practice Tests",
+    "title": "Algorithms Test 2",
+    "url": "https://gateoverflow.in/exam/82/algorithm-test-2",
+    "type": "test"
+  },
+  {
+    "id": 82,
+    "subject": "Algorithms",
+    "category": "Practice Tests",
+    "title": "Algorithms Previous GATE Test 1",
+    "url": "https://gateoverflow.in/exam/66/algorithms-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 83,
+    "subject": "Algorithms",
+    "category": "Practice Tests",
+    "title": "Algorithms GATE 2020 Previous Test 1",
+    "url": "https://gateoverflow.in/exam/145/algorithms-gate2020-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 84,
+    "subject": "Algorithms",
+    "category": "Practice Tests",
+    "title": "Algorithms GATE 2020 Previous Test 2",
+    "url": "https://gateoverflow.in/exam/146/algorithms-gate2020-previous-gate-2",
+    "type": "test"
+  },
+  {
+    "id": 85,
+    "subject": "Digital Logic",
+    "category": "YouTube Lectures",
+    "title": "Digital Logic Full Course \u2014 Neso Academy",
+    "url": "https://youtube.com/playlist?list=PLBlnK6fEyqRjMH3mWf6kwqiTbT798eAOm",
+    "type": "video"
+  },
+  {
+    "id": 86,
+    "subject": "Digital Logic",
+    "category": "Revision Videos",
+    "title": "Digital Logic Revision Live Session",
+    "url": "https://www.youtube.com/live/h-SDoV0_pwQ",
+    "type": "video"
+  },
+  {
+    "id": 87,
+    "subject": "Digital Logic",
+    "category": "NPTEL Lectures",
+    "title": "Digital Logic NPTEL Lectures",
+    "url": "https://youtube.com/playlist?list=PL803563859BF7ED8C",
+    "type": "video"
+  },
+  {
+    "id": 88,
+    "subject": "Digital Logic",
+    "category": "Textbooks",
+    "title": "Digital Logic & Computer Design \u2014 M. Morris Mano | Ch 1-7",
+    "url": "#",
+    "type": "book"
+  },
+  {
+    "id": 89,
+    "subject": "Digital Logic",
+    "category": "Topicwise PYQs",
+    "title": "Digital Logic Topicwise PYQs \u2014 GATE 2025",
+    "url": "https://github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2025",
+    "type": "pyq"
+  },
+  {
+    "id": 90,
+    "subject": "Digital Logic",
+    "category": "Practice Tests",
+    "title": "GO Digital Logic Test 1",
+    "url": "https://gateoverflow.in/exam/33/go2017-digital-1",
+    "type": "test"
+  },
+  {
+    "id": 91,
+    "subject": "Digital Logic",
+    "category": "Practice Tests",
+    "title": "Digital Design Test 2",
+    "url": "https://gateoverflow.in/exam/51/digital-design-set-2",
+    "type": "test"
+  },
+  {
+    "id": 92,
+    "subject": "Digital Logic",
+    "category": "Practice Tests",
+    "title": "Digital Logic GATE 2020 Previous Test 1",
+    "url": "https://gateoverflow.in/exam/157/digital-logic-gate2020-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 93,
+    "subject": "Digital Logic",
+    "category": "Practice Tests",
+    "title": "Digital Logic GATE 2020 Previous Test 2",
+    "url": "https://gateoverflow.in/exam/158/digital-logic-gate2020-previous-gate-2",
+    "type": "test"
+  },
+  {
+    "id": 94,
+    "subject": "Digital Logic",
+    "category": "Practice Tests",
+    "title": "Digital Logic GATE 2020 Previous Test 3",
+    "url": "https://gateoverflow.in/exam/174/digital-logic-gate2020-previous-gate-3",
+    "type": "test"
+  },
+  {
+    "id": 95,
+    "subject": "Digital Logic",
+    "category": "Practice Tests",
+    "title": "Digital Logic GATE 2020 Previous Test 4",
+    "url": "https://gateoverflow.in/exam/175/digital-logic-gate2020-previous-gate-4",
+    "type": "test"
+  },
+  {
+    "id": 96,
+    "subject": "DBMS",
+    "category": "YouTube Lectures",
+    "title": "DBMS Full Course \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLG9aCp4uE-s0bu-I8fgDXXhVLO4qVROGy",
+    "type": "video"
+  },
+  {
+    "id": 97,
+    "subject": "DBMS",
+    "category": "Revision Videos",
+    "title": "DBMS Revision & PYQ Video Solutions",
+    "url": "https://youtube.com/playlist?list=PLIPZ2_p3RNHh3otU-TnAK-GkqrvvOO33C",
+    "type": "video"
+  },
+  {
+    "id": 98,
+    "subject": "DBMS",
+    "category": "NPTEL Lectures",
+    "title": "DBMS NPTEL Lectures",
+    "url": "https://youtube.com/playlist?list=PL-wVMhlYPDDkRQ0XrQ8IuslSiAWPpSfuJ",
+    "type": "video"
+  },
+  {
+    "id": 99,
+    "subject": "DBMS",
+    "category": "Textbooks",
+    "title": "Fundamentals of Database Systems \u2014 Elmasri & Navathe (7E) | Ch 1-9, 14-15",
+    "url": "#",
+    "type": "book"
+  },
+  {
+    "id": 100,
+    "subject": "DBMS",
+    "category": "Topicwise PYQs",
+    "title": "DBMS Topicwise PYQs \u2014 GATE 2025",
+    "url": "https://github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2025",
+    "type": "pyq"
+  },
+  {
+    "id": 101,
+    "subject": "DBMS",
+    "category": "Practice Tests",
+    "title": "Database Systems Test 1",
+    "url": "https://gateoverflow.in/exam/50/database-systems",
+    "type": "test"
+  },
+  {
+    "id": 102,
+    "subject": "DBMS",
+    "category": "Practice Tests",
+    "title": "DBMS Test 2",
+    "url": "https://gateoverflow.in/exam/85/dbms-subject-test-2",
+    "type": "test"
+  },
+  {
+    "id": 103,
+    "subject": "DBMS",
+    "category": "Practice Tests",
+    "title": "Databases GATE 2020 Previous Test 1",
+    "url": "https://gateoverflow.in/exam/155/databases-gate2020-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 104,
+    "subject": "DBMS",
+    "category": "Practice Tests",
+    "title": "Databases GATE 2020 Previous Test 2",
+    "url": "https://gateoverflow.in/exam/156/databases-gate2020-previous-gate-2",
+    "type": "test"
+  },
+  {
+    "id": 105,
+    "subject": "DBMS",
+    "category": "Practice Tests",
+    "title": "Databases GATE 2020 Previous Test 3",
+    "url": "https://gateoverflow.in/exam/172/databases-gate2020-previous-gate-3",
+    "type": "test"
+  },
+  {
+    "id": 106,
+    "subject": "DBMS",
+    "category": "Practice Tests",
+    "title": "Databases GATE 2020 Previous Test 4",
+    "url": "https://gateoverflow.in/exam/173/databases-gate2020-previous-gate-4",
+    "type": "test"
+  },
+  {
+    "id": 107,
+    "subject": "Discrete Mathematics",
+    "category": "YouTube Lectures",
+    "title": "Propositional Logic \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLIPZ2_p3RNHillKxh1_iFeZ",
+    "type": "video"
+  },
+  {
+    "id": 108,
+    "subject": "Discrete Mathematics",
+    "category": "YouTube Lectures",
+    "title": "Combinatorics \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLIPZ2_p3RNHgm_UqwqckMxM68HS4B",
+    "type": "video"
+  },
+  {
+    "id": 109,
+    "subject": "Discrete Mathematics",
+    "category": "YouTube Lectures",
+    "title": "Recurrence Relations \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLIPZ2_p3RNHhhTH0o1JBMg",
+    "type": "video"
+  },
+  {
+    "id": 110,
+    "subject": "Discrete Mathematics",
+    "category": "YouTube Lectures",
+    "title": "Group Theory \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLIPZ2_p3RNHhXves0XVa8d5O6F4rUi",
+    "type": "video"
+  },
+  {
+    "id": 111,
+    "subject": "Discrete Mathematics",
+    "category": "YouTube Lectures",
+    "title": "Graph Theory \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLIPZ2_p3RNHjQoj0k-BlI9zXE0QKdl",
+    "type": "video"
+  },
+  {
+    "id": 112,
+    "subject": "Discrete Mathematics",
+    "category": "YouTube Lectures",
+    "title": "Set Theory \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLIPZ2_p3RNHjHnhdkPWFAlcizVQJ8w4T",
+    "type": "video"
+  },
+  {
+    "id": 113,
+    "subject": "Discrete Mathematics",
+    "category": "Revision Videos",
+    "title": "Discrete Maths Revision & PYQ Solutions",
+    "url": "https://youtube.com/playlist?list=PL3eEXnCBViH-WZfR3PRFfYs7WjUgcBlAZ",
+    "type": "video"
+  },
+  {
+    "id": 114,
+    "subject": "Discrete Mathematics",
+    "category": "NPTEL Lectures",
+    "title": "Discrete Maths NPTEL Lectures",
+    "url": "https://youtube.com/playlist?list=PLgMDNELGJ1Ca7hpEIYtWvMXKcTx88OD2O",
+    "type": "video"
+  },
+  {
+    "id": 115,
+    "subject": "Discrete Mathematics",
+    "category": "Textbooks",
+    "title": "Discrete Mathematics & Its Applications \u2014 Kenneth Rosen (Indian 7E) | Ch 1-2,4-8,11",
+    "url": "#",
+    "type": "book"
+  },
+  {
+    "id": 116,
+    "subject": "Discrete Mathematics",
+    "category": "Textbooks",
+    "title": "Discrete Mathematics with Applications \u2014 Susanna Epp (4E) | Ch 1-12",
+    "url": "#",
+    "type": "book"
+  },
+  {
+    "id": 117,
+    "subject": "Discrete Mathematics",
+    "category": "Topicwise PYQs",
+    "title": "Discrete Maths Topicwise PYQs \u2014 GATE 2025",
+    "url": "https://github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2025",
+    "type": "pyq"
+  },
+  {
+    "id": 118,
+    "subject": "Discrete Mathematics",
+    "category": "Practice Tests",
+    "title": "GO Classes 2025 Quiz \u2014 Propositional Logic 1",
+    "url": "https://gateoverflow.in/exam/601/go-classes-2025-weekly-quiz-5-propositional-log",
+    "type": "test"
+  },
+  {
+    "id": 119,
+    "subject": "Discrete Mathematics",
+    "category": "Practice Tests",
+    "title": "GO Classes 2025 Quiz \u2014 Propositional Logic 2",
+    "url": "https://gateoverflow.in/exam/602/go-classes-2025-weekly-quiz-6-propositional-log",
+    "type": "test"
+  },
+  {
+    "id": 120,
+    "subject": "Discrete Mathematics",
+    "category": "Practice Tests",
+    "title": "GO Classes 2025 Quiz \u2014 Set Theory",
+    "url": "https://gateoverflow.in/exam/605/go-classes-2025-weekly-quiz-8-set-theory",
+    "type": "test"
+  },
+  {
+    "id": 121,
+    "subject": "Discrete Mathematics",
+    "category": "Practice Tests",
+    "title": "GO Classes 2025 Quiz \u2014 Functions",
+    "url": "https://gateoverflow.in/exam/614/go-classes-cs-2025-weekly-quiz-6-functions",
+    "type": "test"
+  },
+  {
+    "id": 122,
+    "subject": "Discrete Mathematics",
+    "category": "Practice Tests",
+    "title": "GO Classes 2025 Quiz \u2014 Relations",
+    "url": "https://gateoverflow.in/exam/622/go-classes-cs-2025-weekly-quiz-7-relations",
+    "type": "test"
+  },
+  {
+    "id": 123,
+    "subject": "Discrete Mathematics",
+    "category": "Practice Tests",
+    "title": "GO Classes 2025 Quiz \u2014 Lattice & Partial Orders",
+    "url": "https://gateoverflow.in/exam/641/go-classes-cs-2025-weekly-quiz-15-lattice-%26-p",
+    "type": "test"
+  },
+  {
+    "id": 124,
+    "subject": "Discrete Mathematics",
+    "category": "Practice Tests",
+    "title": "Propositional Logic Test 1",
+    "url": "https://gateoverflow.in/exam/438/discrete-mathematics-propositional-logic-test-1",
+    "type": "test"
+  },
+  {
+    "id": 125,
+    "subject": "Discrete Mathematics",
+    "category": "Practice Tests",
+    "title": "Set Theory & Algebra GATE 2020",
+    "url": "https://gateoverflow.in/exam/191/set-theory-%26-algebra-gate2020-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 126,
+    "subject": "Discrete Mathematics",
+    "category": "Practice Tests",
+    "title": "Combinatorics GATE 2020",
+    "url": "https://gateoverflow.in/exam/193/combinatorics-gate2020-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 127,
+    "subject": "Discrete Mathematics",
+    "category": "Practice Tests",
+    "title": "Graph Theory GATE 2020",
+    "url": "https://gateoverflow.in/exam/196/graph-theory-gate2020-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 128,
+    "subject": "Linear Algebra",
+    "category": "YouTube Lectures",
+    "title": "Linear Algebra Full Course \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLIPZ2_p3RNHhGLQ1ZT37KLpBMAD90CM4_",
+    "type": "video"
+  },
+  {
+    "id": 129,
+    "subject": "Linear Algebra",
+    "category": "Revision Videos",
+    "title": "Linear Algebra Revision Live Session",
+    "url": "https://www.youtube.com/live/7vdSWFVKzZg",
+    "type": "video"
+  },
+  {
+    "id": 130,
+    "subject": "Linear Algebra",
+    "category": "NPTEL Lectures",
+    "title": "Linear Algebra NPTEL Lectures",
+    "url": "https://youtube.com/playlist?list=PLFW6lRTa1g80fZ1giRbqbe_XdXPdkkyqY",
+    "type": "video"
+  },
+  {
+    "id": 131,
+    "subject": "Linear Algebra",
+    "category": "YouTube Lectures",
+    "title": "3Blue1Brown \u2014 Essence of Linear Algebra (Intuition)",
+    "url": "https://youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
+    "type": "video"
+  },
+  {
+    "id": 132,
+    "subject": "Linear Algebra",
+    "category": "Topicwise PYQs",
+    "title": "Linear Algebra Topicwise PYQs \u2014 GATE 2025",
+    "url": "https://github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2025",
+    "type": "pyq"
+  },
+  {
+    "id": 133,
+    "subject": "Linear Algebra",
+    "category": "Practice Tests",
+    "title": "GO Classes 2025 Quiz \u2014 Linear Algebra 1",
+    "url": "https://gateoverflow.in/exam/598/go-classes-2025-weekly-quiz-3-fundamental-cours",
+    "type": "test"
+  },
+  {
+    "id": 134,
+    "subject": "Linear Algebra",
+    "category": "Practice Tests",
+    "title": "GO Classes 2025 Quiz \u2014 Linear Algebra 2",
+    "url": "https://gateoverflow.in/exam/600/go-classes-2025-weekly-quiz-4-linear-algebra",
+    "type": "test"
+  },
+  {
+    "id": 135,
+    "subject": "Linear Algebra",
+    "category": "Practice Tests",
+    "title": "Linear Algebra Previous GATE Test 1",
+    "url": "https://gateoverflow.in/exam/68/linear-algebra-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 136,
+    "subject": "Linear Algebra",
+    "category": "Practice Tests",
+    "title": "Linear Algebra GATE 2020 Previous Test 1",
+    "url": "https://gateoverflow.in/exam/161/linear-algebra-gate2020-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 137,
+    "subject": "Linear Algebra",
+    "category": "Practice Tests",
+    "title": "Linear Algebra GATE 2020 Previous Test 2",
+    "url": "https://gateoverflow.in/exam/162/linear-algebra-gate2020-previous-gate-2",
+    "type": "test"
+  },
+  {
+    "id": 138,
+    "subject": "Probability",
+    "category": "YouTube Lectures",
+    "title": "Probability Full Course \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLhLZ_zxDsyOIKbQfKFM05BLYRhUZ7JP-M",
+    "type": "video"
+  },
+  {
+    "id": 139,
+    "subject": "Probability",
+    "category": "Revision Videos",
+    "title": "Probability Revision Video",
+    "url": "https://youtu.be/_nuQwy9DGmw",
+    "type": "video"
+  },
+  {
+    "id": 140,
+    "subject": "Probability",
+    "category": "NPTEL Lectures",
+    "title": "Probability NPTEL Lectures",
+    "url": "https://youtube.com/playlist?list=PLyqSpQzTE6M_JcleDbrVyPnE0PixKs2JE",
+    "type": "video"
+  },
+  {
+    "id": 141,
+    "subject": "Probability",
+    "category": "Textbooks",
+    "title": "Introduction to Probability Models \u2014 Sheldon M. Ross",
+    "url": "#",
+    "type": "book"
+  },
+  {
+    "id": 142,
+    "subject": "Probability",
+    "category": "Notes",
+    "title": "Probability Course \u2014 Online Reference (probabilitycourse.com)",
+    "url": "https://www.probabilitycourse.com/",
+    "type": "notes"
+  },
+  {
+    "id": 143,
+    "subject": "Probability",
+    "category": "Topicwise PYQs",
+    "title": "Probability Topicwise PYQs \u2014 GATE 2025",
+    "url": "https://github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2025",
+    "type": "pyq"
+  },
+  {
+    "id": 144,
+    "subject": "Probability",
+    "category": "Practice Tests",
+    "title": "GO Classes 2025 Quiz \u2014 Conditional Probability",
+    "url": "https://gateoverflow.in/exam/623/go-classes-cs-da-2025-weekly-quiz-6-conditional",
+    "type": "test"
+  },
+  {
+    "id": 145,
+    "subject": "Probability",
+    "category": "Practice Tests",
+    "title": "GO Classes 2025 Quiz \u2014 Probability Distributions",
+    "url": "https://gateoverflow.in/exam/628/go-classes-2025-weekly-quiz-13-probability-dist",
+    "type": "test"
+  },
+  {
+    "id": 146,
+    "subject": "Probability",
+    "category": "Practice Tests",
+    "title": "Probability Previous GATE Test 1",
+    "url": "https://gateoverflow.in/exam/67/probability-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 147,
+    "subject": "Probability",
+    "category": "Practice Tests",
+    "title": "Probability GATE 2020 Previous Test 1",
+    "url": "https://gateoverflow.in/exam/159/probability-gate2020-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 148,
+    "subject": "Probability",
+    "category": "Practice Tests",
+    "title": "Probability GATE 2020 Previous Test 2",
+    "url": "https://gateoverflow.in/exam/160/probability-gate2020-previous-gate-2",
+    "type": "test"
+  },
+  {
+    "id": 149,
+    "subject": "Calculus",
+    "category": "Revision Videos",
+    "title": "Calculus Revision & PYQ Solutions \u2014 GO Classes",
+    "url": "https://youtube.com/playlist?list=PLIPZ2_p3RNHi3R5H_NDKCB3aGvtLYlLrz",
+    "type": "video"
+  },
+  {
+    "id": 150,
+    "subject": "Calculus",
+    "category": "NPTEL Lectures",
+    "title": "Calculus NPTEL Lectures",
+    "url": "https://youtube.com/playlist?list=PLEAYkSg4uSQ0q9CDkHkJGdUTQOgH1DLDj",
+    "type": "video"
+  },
+  {
+    "id": 151,
+    "subject": "Calculus",
+    "category": "YouTube Lectures",
+    "title": "Khan Academy Calculus 1 (Free)",
+    "url": "https://www.khanacademy.org/math/calculus-1",
+    "type": "video"
+  },
+  {
+    "id": 152,
+    "subject": "Calculus",
+    "category": "Topicwise PYQs",
+    "title": "Calculus Topicwise PYQs \u2014 GATE 2025",
+    "url": "https://github.com/GATEOverflow/GO-PDFs/releases/tag/gatecse-2025",
+    "type": "pyq"
+  },
+  {
+    "id": 153,
+    "subject": "Calculus",
+    "category": "Practice Tests",
+    "title": "GO Classes 2025 Quiz \u2014 Calculus",
+    "url": "https://gateoverflow.in/exam/659/go-classes-2025-weekly-quiz-21-calculus",
+    "type": "test"
+  },
+  {
+    "id": 154,
+    "subject": "Calculus",
+    "category": "Practice Tests",
+    "title": "Calculus GATE 2020 Previous Test 1",
+    "url": "https://gateoverflow.in/exam/164/calculus-gate2020-previous-gate-1",
+    "type": "test"
+  },
+  {
+    "id": 155,
+    "subject": "General Aptitude",
+    "category": "YouTube Lectures",
+    "title": "Aptitude \u2014 Resources, Short Notes & Topic List",
+    "url": "https://youtu.be/IADuDzccEOI",
+    "type": "video"
+  },
+  {
+    "id": 156,
+    "subject": "General Aptitude",
+    "category": "Practice Tests",
+    "title": "GO Classes 2025 Monthly Quiz 1 \u2014 General Aptitude",
+    "url": "https://gateoverflow.in/exam/610/go-classes-2025-monthly-quiz-1-general-aptitude",
+    "type": "test"
+  },
+  {
+    "id": 157,
+    "subject": "General Aptitude",
+    "category": "Practice Tests",
+    "title": "GO Classes 2025 Monthly Quiz 2 \u2014 General Aptitude",
+    "url": "https://gateoverflow.in/exam/631/go-classes-cs-da-2025-monthly-quiz-2-general-ap",
+    "type": "test"
+  },
+  {
+    "id": 158,
+    "subject": "General Aptitude",
+    "category": "Practice Tests",
+    "title": "GO Classes 2025 Monthly Quiz 3 \u2014 General Aptitude",
+    "url": "https://gateoverflow.in/exam/660/go-classes-cs-da-2025-monthly-quiz-3-general-ap",
+    "type": "test"
+  },
+  {
+    "id": 159,
+    "subject": "General Aptitude",
+    "category": "Practice Tests",
+    "title": "GO Aptitude Test 1",
+    "url": "https://gateoverflow.in/exam/36/go2017-aptitude-1",
+    "type": "test"
+  },
+  {
+    "id": 160,
+    "subject": "General Aptitude",
+    "category": "Practice Tests",
+    "title": "General Aptitude Set 2",
+    "url": "https://gateoverflow.in/exam/64/general-aptitude-set-2",
+    "type": "test"
+  },
+  {
+    "id": 161,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "Full Mock \u2014 GO 2017 Mock 1",
+    "url": "https://gateoverflow.in/exam/70/go-17-mock-1",
+    "type": "test"
+  },
+  {
+    "id": 162,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "Full Mock \u2014 GO 2017 Mock 2",
+    "url": "https://gateoverflow.in/exam/73/go-17-mock-2",
+    "type": "test"
+  },
+  {
+    "id": 163,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "Full Mock \u2014 GO 2017 Mock 3",
+    "url": "https://gateoverflow.in/exam/74/go-17-mock-3",
+    "type": "test"
+  },
+  {
+    "id": 164,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "Full Mock \u2014 GO 2018 Mock 4",
+    "url": "https://gateoverflow.in/exam/79/go-18-mock-4",
+    "type": "test"
+  },
+  {
+    "id": 165,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "Full Mock \u2014 Ruturaj Mock 1",
+    "url": "https://gateoverflow.in/exam/126/test-by-ruturaj-mock-1",
+    "type": "test"
+  },
+  {
+    "id": 166,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "Full Mock \u2014 Applied Course 2019 Mock 1",
+    "url": "https://gateoverflow.in/exam/136/applied-course-2019-mock1",
+    "type": "test"
+  },
+  {
+    "id": 167,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "GATE CSE 2024 Set 1 \u2014 Original Paper",
+    "url": "https://gateoverflow.in/exam/594/gate-cse-2024-set-1-original-paper",
+    "type": "test"
+  },
+  {
+    "id": 168,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "GATE CSE 2024 Set 2 \u2014 Original Paper",
+    "url": "https://gateoverflow.in/exam/595/gate-cse-2024-set-2-original-paper",
+    "type": "test"
+  },
+  {
+    "id": 169,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "GATE CSE 2023 \u2014 Original Paper",
+    "url": "https://gateoverflow.in/exam/430/gate-cse-2023-original-paper",
+    "type": "test"
+  },
+  {
+    "id": 170,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "GATE CSE 2022",
+    "url": "https://gateoverflow.in/exam/298/gate-cse-2022",
+    "type": "test"
+  },
+  {
+    "id": 171,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "GATE CSE 2021 Set 1",
+    "url": "https://gateoverflow.in/exam/263/gate-2021",
+    "type": "test"
+  },
+  {
+    "id": 172,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "GATE CSE 2021 Set 2",
+    "url": "https://gateoverflow.in/exam/264/gate-cse-2021-set-2",
+    "type": "test"
+  },
+  {
+    "id": 173,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "GATE CSE 2020",
+    "url": "https://gateoverflow.in/exam/218/gate-cse-2020",
+    "type": "test"
+  },
+  {
+    "id": 174,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "GATE CSE 2019",
+    "url": "https://gateoverflow.in/exam/141/gate2019",
+    "type": "test"
+  },
+  {
+    "id": 175,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "GATE CSE 2018",
+    "url": "https://gateoverflow.in/exam/88/gate2018",
+    "type": "test"
+  },
+  {
+    "id": 176,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "GATE CSE 2017 Set 1",
+    "url": "https://gateoverflow.in/exam/76/gate-2017-set-1",
+    "type": "test"
+  },
+  {
+    "id": 177,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "GATE CSE 2017 Set 2",
+    "url": "https://gateoverflow.in/exam/75/gate-2017-set-2",
+    "type": "test"
+  },
+  {
+    "id": 178,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "GATE CSE 2016 Set 1",
+    "url": "https://gateoverflow.in/exam/8/gate-2016-1",
+    "type": "test"
+  },
+  {
+    "id": 179,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "GATE CSE 2016 Set 2",
+    "url": "https://gateoverflow.in/exam/9/gate-2016-2",
+    "type": "test"
+  },
+  {
+    "id": 180,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "GATE CSE 2015 Set 1",
+    "url": "https://gateoverflow.in/exam/10/gate-2015-1",
+    "type": "test"
+  },
+  {
+    "id": 181,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "GATE CSE 2015 Set 2",
+    "url": "https://gateoverflow.in/exam/11/gate-2015-2",
+    "type": "test"
+  },
+  {
+    "id": 182,
+    "subject": "General Aptitude",
+    "category": "Mock Tests",
+    "title": "GATE CSE 2015 Set 3",
+    "url": "https://gateoverflow.in/exam/12/gate-2015-3",
+    "type": "test"
+  },
+  {
+    "id": 183,
+    "subject": "General Aptitude",
+    "category": "Notes",
+    "title": "Notes from Standard Books for GATE CSE (Google Drive)",
+    "url": "https://drive.google.com/drive/folders/1oGCYictHLqXE1skdkJ8PnaefBnLrRXwG",
+    "type": "notes"
+  },
+  {
+    "id": 184,
+    "subject": "General Aptitude",
+    "category": "Notes",
+    "title": "Handwritten Notes for GATE CSE (GitHub)",
+    "url": "https://github.com/baquer/GATE-and-CSE-Resources-for-Students",
+    "type": "notes"
+  },
+  {
+    "id": 185,
+    "subject": "General Aptitude",
+    "category": "Notes",
+    "title": "Short Notes & Important Questions \u2014 Video Guide",
+    "url": "https://youtu.be/9HAxjug36wA",
+    "type": "notes"
+  }
+]

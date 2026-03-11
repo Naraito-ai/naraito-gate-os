@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta http-equiv="refresh" content="0; url=login.html"/>
+  <title>Naraito GATE OS</title>
+  <style>
+    body { background:#010409; display:flex; align-items:center; justify-content:center; height:100vh; margin:0; font-family:monospace; color:#00d4ff; }
+  </style>
+</head>
+<body>
+  <div>Loading Naraito GATE OS...</div>
+  <script>
+    if (localStorage.getItem('gate_user')) window.location.href = 'desktop.html';
+    else window.location.href = 'login.html';
+  </script>
+</body>
+</html>

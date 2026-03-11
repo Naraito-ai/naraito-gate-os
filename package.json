@@ -1,0 +1,30 @@
+{
+  "name": "naraito-gate-os",
+  "version": "1.0.0",
+  "description": "Naraito GATE OS — Smart Preparation System for GATE CSE",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "generate:questions": "node backend/scripts/generateQuestions.js 500",
+    "generate:resources": "node backend/scripts/generateResources.js 300",
+    "generate:all": "npm run generate:questions && npm run generate:resources"
+  },
+  "keywords": ["GATE", "CSE", "preparation", "education"],
+  "author": "Naraito",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.1",
+    "express": "~4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
