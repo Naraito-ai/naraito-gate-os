@@ -1,3 +1,4 @@
+const API_BASE = "https://naraito-gate-os.onrender.com";
 // ============================================================
 // NARAITO GATE OS — Authentication Module
 // Built by Naraito
